@@ -82,6 +82,8 @@ Below are the key files and folders in the codebase:
 ├── package.json                 # Project metadata, dependencies, and npm scripts
 ├── README.md                    # Project overview and setup documentation
 └── server.js                    # Node.js server, /api/... routes, and static file serving
+```
+
 Setup & Local Development
 Follow these steps to run GrowUp locally:
 
@@ -98,16 +100,16 @@ No API key? GrowUp still runs and uses simulated prices labeled "SIMULATED DATA"
 
 3. Install Dependencies
 Install project packages:
-
-Bash
+```
 npm install
+```
+
 4. Start the Server
 Start the application and open http://localhost:3000 in your browser:
-
-Bash
+```
 npm start
-
-Security & Deployment Notes
+```
+### Security & Deployment Notes
 Never hardcode TWELVEDATA_API_KEY inside public/ or commit .env to Git.
 
 When deploying to Render, Railway, or Fly.io, configure TWELVEDATA_API_KEY in the hosting provider's environment variables dashboard and ensure server.js listens on process.env.PORT || 3000.
