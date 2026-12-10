@@ -113,5 +113,3 @@ npm start
 Never hardcode TWELVEDATA_API_KEY inside public/ or commit .env to Git.
 
 When deploying to Render, Railway, or Fly.io, configure TWELVEDATA_API_KEY in the hosting provider's environment variables dashboard and ensure server.js listens on process.env.PORT || 3000.
-
-You can paste this directly into `README.md`, then stage, commit, and push it to `main` whenever yo
