@@ -109,7 +109,7 @@ Start the application and open http://localhost:3000 in your browser:
 ```
 npm start
 ```
-### Security & Deployment Notes
+## Security & Deployment Notes
 Never hardcode TWELVEDATA_API_KEY inside public/ or commit .env to Git.
 
 When deploying to Render, Railway, or Fly.io, configure TWELVEDATA_API_KEY in the hosting provider's environment variables dashboard and ensure server.js listens on process.env.PORT || 3000.
